@@ -96,7 +96,7 @@
 <div class="auftakt">
 <p class="art"><span class="marke">in development</span></p>
 <h1>Brokkoli IDE</h1>
-<p class="einstieg">A workspace in which a local language model works on projects on your own computer without internet.</p>
+<p class="einstieg">A workspace in which a local language model works through projects ticket by ticket on your own computer. A ticket is only done once it has been checked and accepted by a person.</p>
 <figure class="fenster">
 <picture>
 <source media="(max-width: 40rem) and (prefers-color-scheme: dark)" srcset="/bilder/ide-chat-schmal-dunkel.png" width="500" height="760">
@@ -106,6 +106,13 @@
 </picture>
 </figure>
 </div>
+<h2>From ticket to saved state</h2>
+<ul>
+<li><strong>Ticket with “Done when” (Fertig wenn)</strong> Every task is a ticket and states what counts as done.</li>
+<li><strong>Checks on hand-in</strong> When the model hands in a ticket, the app checks the result by fixed rules and without a model. It checks, for example, whether placeholders were left behind, whether tests were changed and whether the program starts.</li>
+<li><strong>Acceptance by a person</strong> The ticket shows the target image and the result side by side. “Accept” (Abnehmen) marks the ticket as done, “Back to the model” (Zurück an das Modell) returns it with a comment.</li>
+<li><strong>One saved state per ticket</strong> With every acceptance, the app saves the state of the project. This shows which ticket changed what.</li>
+</ul>
 <div class="band">
 <h2>A tour</h2>
 <fieldset class="rundgang punkte-4">
@@ -173,9 +180,10 @@
 <h2>What else it can do</h2>
 <ul>
 <li><strong>Chat in the project</strong> The model reads and changes files in the chosen project. Above the input field it says what the model is currently doing.</li>
-<li><strong>Access only to the chosen project</strong> The model sees other folders only if they are expressly added.</li>
+<li><strong>Access only to the chosen project</strong> The operating system enforces this boundary. The model sees other folders only if they are expressly added.</li>
 <li><strong>Internet per project</strong> For each project, the internet is either off or allowed only after asking.</li>
 <li><strong>Chats are kept</strong> Each project can have several chats. History and memory survive a restart.</li>
+<li><strong>Computing on a second device</strong> The model can run on a second computer on your own network. The project stays on the first.</li>
 </ul>
 <h2>Who it is for</h2>
 <p class="lauf">Brokkoli IDE is meant for anyone who works on their own files with a language model and wants to keep those files on their own computer. It is also meant for places without internet, for example while travelling.</p>

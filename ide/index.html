@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDE – Brokkoli Labs</title>
+<meta name="description" content="Brokkoli IDE, in development: a workspace for local language models that works on your own computer without internet.">
+<link rel="canonical" href="https://brokkolilabs.com/ide/">
+<link rel="alternate" hreflang="de" href="https://brokkolilabs.de/ide/">
+<link rel="alternate" hreflang="en" href="https://brokkolilabs.com/ide/">
+<link rel="alternate" hreflang="x-default" href="https://brokkolilabs.com/ide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brokkoli Labs">
+<meta property="og:title" content="IDE – Brokkoli Labs">
+<meta property="og:description" content="Brokkoli IDE, in development: a workspace for local language models that works on your own computer without internet.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://brokkolilabs.com/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brokkoli Labs develops software that runs on your own computer.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/werte.css">
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body class="seite-ide breit">
+<a class="sprung" href="#inhalt">Skip to content</a>
+<header class="kopf">
+<a class="name" href="/">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="184 184 656 656" class="logo" aria-hidden="true">
+<mask id="fugen" maskUnits="userSpaceOnUse" x="184" y="184" width="656" height="656">
+<g transform="translate(0 34)">
+<path d="M 410 792 C 410 752 412 722 416 692 C 388 660 358 610 352 540 L 672 540 C 666 610 636 660 608 692 C 612 722 614 752 614 792 Q 512 808 410 792 Z" fill="#fff"/>
+<path d="M 438 556 C 448 590 462 622 478 650 C 484 620 484 590 480 556 Z" fill="#000"/>
+<path d="M 586 556 C 576 590 562 622 546 650 C 540 620 540 590 544 556 Z" fill="#000"/>
+<circle cx="512.0" cy="245.8" r="110.5" fill="#000"/>
+<circle cx="439.3" cy="299.5" r="97.8" fill="#000"/>
+<circle cx="584.7" cy="299.5" r="97.8" fill="#000"/>
+<circle cx="512.0" cy="318.4" r="110.5" fill="#000"/>
+<circle cx="512.0" cy="245.8" r="88.5" fill="#fff"/>
+<circle cx="439.3" cy="299.5" r="75.8" fill="#fff"/>
+<circle cx="584.7" cy="299.5" r="75.8" fill="#fff"/>
+<circle cx="512.0" cy="318.4" r="88.5" fill="#fff"/>
+<circle cx="316.0" cy="343.0" r="95.9" fill="#000"/>
+<circle cx="255.3" cy="387.9" r="85.4" fill="#000"/>
+<circle cx="376.7" cy="387.9" r="85.4" fill="#000"/>
+<circle cx="316.0" cy="403.8" r="95.9" fill="#000"/>
+<circle cx="316.0" cy="343.0" r="73.9" fill="#fff"/>
+<circle cx="255.3" cy="387.9" r="63.4" fill="#fff"/>
+<circle cx="376.7" cy="387.9" r="63.4" fill="#fff"/>
+<circle cx="316.0" cy="403.8" r="73.9" fill="#fff"/>
+<circle cx="708.0" cy="343.0" r="95.9" fill="#000"/>
+<circle cx="647.3" cy="387.9" r="85.4" fill="#000"/>
+<circle cx="768.7" cy="387.9" r="85.4" fill="#000"/>
+<circle cx="708.0" cy="403.8" r="95.9" fill="#000"/>
+<circle cx="708.0" cy="343.0" r="73.9" fill="#fff"/>
+<circle cx="647.3" cy="387.9" r="63.4" fill="#fff"/>
+<circle cx="768.7" cy="387.9" r="63.4" fill="#fff"/>
+<circle cx="708.0" cy="403.8" r="73.9" fill="#fff"/>
+<circle cx="340.0" cy="470.6" r="84.7" fill="#000"/>
+<circle cx="288.5" cy="508.7" r="75.8" fill="#000"/>
+<circle cx="391.5" cy="508.7" r="75.8" fill="#000"/>
+<circle cx="340.0" cy="522.2" r="84.7" fill="#000"/>
+<circle cx="340.0" cy="470.6" r="62.7" fill="#fff"/>
+<circle cx="288.5" cy="508.7" r="53.8" fill="#fff"/>
+<circle cx="391.5" cy="508.7" r="53.8" fill="#fff"/>
+<circle cx="340.0" cy="522.2" r="62.7" fill="#fff"/>
+<circle cx="684.0" cy="470.6" r="84.7" fill="#000"/>
+<circle cx="632.5" cy="508.7" r="75.8" fill="#000"/>
+<circle cx="735.5" cy="508.7" r="75.8" fill="#000"/>
+<circle cx="684.0" cy="522.2" r="84.7" fill="#000"/>
+<circle cx="684.0" cy="470.6" r="62.7" fill="#fff"/>
+<circle cx="632.5" cy="508.7" r="53.8" fill="#fff"/>
+<circle cx="735.5" cy="508.7" r="53.8" fill="#fff"/>
+<circle cx="684.0" cy="522.2" r="62.7" fill="#fff"/>
+<circle cx="512.0" cy="455.8" r="90.3" fill="#000"/>
+<circle cx="455.9" cy="497.3" r="80.6" fill="#000"/>
+<circle cx="568.1" cy="497.3" r="80.6" fill="#000"/>
+<circle cx="512.0" cy="512.0" r="90.3" fill="#000"/>
+<circle cx="512.0" cy="455.8" r="68.3" fill="#fff"/>
+<circle cx="455.9" cy="497.3" r="58.6" fill="#fff"/>
+<circle cx="568.1" cy="497.3" r="58.6" fill="#fff"/>
+<circle cx="512.0" cy="512.0" r="68.3" fill="#fff"/>
+</g>
+</mask>
+<rect x="184" y="184" width="656" height="656" fill="currentColor" mask="url(#fugen)"/>
+</svg>
+<span>Brokkoli Labs</span>
+</a>
+<nav aria-label="Navigation">
+<a href="/ide/" aria-current="page">IDE</a>
+<a href="/about/">About</a>
+<a href="https://brokkolilabs.de/ide/" hreflang="de" lang="de">Deutsch</a>
+</nav>
+</header>
+<main id="inhalt">
+<div class="auftakt">
+<p class="art"><span class="marke">in development</span></p>
+<h1>Brokkoli IDE</h1>
+<p class="einstieg">A workspace in which a local language model works on projects on your own computer without internet.</p>
+<figure class="fenster">
+<picture>
+<source media="(max-width: 40rem) and (prefers-color-scheme: dark)" srcset="/bilder/ide-chat-schmal-dunkel.png" width="500" height="760">
+<source media="(max-width: 40rem)" srcset="/bilder/ide-chat-schmal-hell.png" width="500" height="760">
+<source media="(prefers-color-scheme: dark)" srcset="/bilder/ide-chat-dunkel.png" width="1280" height="760">
+<img src="/bilder/ide-chat-hell.png" alt="Window of Brokkoli IDE: on the left the chat with the steps of the task and the model’s answer, on the right the files of the project" width="1280" height="760">
+</picture>
+</figure>
+</div>
+<div class="band">
+<h2>A tour</h2>
+<fieldset class="rundgang punkte-4">
+<legend class="unsichtbar">Ansicht wählen</legend>
+<input type="radio" name="rundgang" id="rundgang-1" checked>
+<input type="radio" name="rundgang" id="rundgang-2">
+<input type="radio" name="rundgang" id="rundgang-3">
+<input type="radio" name="rundgang" id="rundgang-4">
+<div class="leiste">
+<label for="rundgang-1">Roadmap</label>
+<label for="rundgang-2">Approval</label>
+<label for="rundgang-3">Changes</label>
+<label for="rundgang-4">Preview</label>
+</div>
+<div class="tafeln">
+<div class="tafel">
+<h3>Tasks in lanes</h3>
+<p>The tasks of a project are kept as tickets in the lanes Done (Fertig), Now (Jetzt) and Next (Danach), as cards or as a list. A ticket dragged onto another one comes after it.</p>
+<figure class="fenster">
+<picture>
+<source media="(max-width: 40rem) and (prefers-color-scheme: dark)" srcset="/bilder/ide-roadmap-schmal-dunkel.png" width="640" height="640">
+<source media="(max-width: 40rem)" srcset="/bilder/ide-roadmap-schmal-hell.png" width="640" height="640">
+<source media="(prefers-color-scheme: dark)" srcset="/bilder/ide-roadmap-dunkel.png" width="1280" height="760">
+<img src="/bilder/ide-roadmap-hell.png" alt="The roadmap shows tickets as cards in the lanes Done (Fertig), Now (Jetzt) and Next (Danach), arrows connect tickets that follow one another" width="1280" height="760" loading="lazy">
+</picture>
+</figure>
+</div>
+<div class="tafel">
+<h3>Approval before commands</h3>
+<p>Before commands that are not considered harmless, the app shows the full wording and waits for Allow (Erlauben) or Deny (Ablehnen). The approval step can be switched off for a chat.</p>
+<figure class="fenster">
+<picture>
+<source media="(max-width: 40rem) and (prefers-color-scheme: dark)" srcset="/bilder/ide-rueckfrage-schmal-dunkel.png" width="500" height="538">
+<source media="(max-width: 40rem)" srcset="/bilder/ide-rueckfrage-schmal-hell.png" width="500" height="538">
+<source media="(prefers-color-scheme: dark)" srcset="/bilder/ide-rueckfrage-dunkel.png" width="1280" height="760">
+<img src="/bilder/ide-rueckfrage-hell.png" alt="In the chat a card asks “May this command run?” (Darf dieser Befehl laufen?), below it are the command and the buttons Deny (Ablehnen) and Allow (Erlauben)" width="1280" height="760" loading="lazy">
+</picture>
+</figure>
+</div>
+<div class="tafel">
+<h3>Every change in view</h3>
+<p>Next to the chat, what has been added and what has been removed since the last saved state is shown in colour. New files are included.</p>
+<figure class="fenster">
+<picture>
+<source media="(max-width: 40rem) and (prefers-color-scheme: dark)" srcset="/bilder/ide-aenderungen-schmal-dunkel.png" width="600" height="640">
+<source media="(max-width: 40rem)" srcset="/bilder/ide-aenderungen-schmal-hell.png" width="600" height="640">
+<source media="(prefers-color-scheme: dark)" srcset="/bilder/ide-aenderungen-dunkel.png" width="1280" height="760">
+<img src="/bilder/ide-aenderungen-hell.png" alt="The Changes (Änderungen) tab shows two files with added and removed lines highlighted in colour" width="1280" height="760" loading="lazy">
+</picture>
+</figure>
+</div>
+<div class="tafel">
+<h3>Showing instead of describing</h3>
+<p>HTML pages of the project can be used in the preview and reload after changes. Whatever should be different is marked there and sent to the model with a comment.</p>
+<figure class="fenster hoch">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="/bilder/ide-vorschau-dunkel.png" width="620" height="732">
+<img src="/bilder/ide-vorschau-hell.png" alt="The preview shows a web page at phone width, one area is marked, below it is a field for the comment" width="620" height="732" loading="lazy">
+</picture>
+</figure>
+</div>
+</div>
+</fieldset>
+</div>
+<h2>What else it can do</h2>
+<ul>
+<li><strong>Chat in the project</strong> The model reads and changes files in the chosen project. Above the input field it says what the model is currently doing.</li>
+<li><strong>Access only to the chosen project</strong> The model sees other folders only if they are expressly added.</li>
+<li><strong>Internet per project</strong> For each project, the internet is either off or allowed only after asking.</li>
+<li><strong>Chats are kept</strong> Each project can have several chats. History and memory survive a restart.</li>
+</ul>
+<h2>Who it is for</h2>
+<p class="lauf">Brokkoli IDE is meant for anyone who works on their own files with a language model and wants to keep those files on their own computer. It is also meant for places without internet, for example while travelling.</p>
+<h2>Systems</h2>
+<p class="lauf">Brokkoli IDE is being developed for macOS first; the points above describe this version.</p>
+<p class="lauf">A version for Windows is in progress.</p>
+<h2>Download</h2>
+<div class="hinweis">
+<p>The download will appear here as soon as the first version is finished.</p>
+</div>
+</main>
+<footer class="fuss">
+<a href="/legal-notice/">Legal notice</a>
+<a href="/privacy/">Privacy</a>
+</footer>
+</body>
+</html>
